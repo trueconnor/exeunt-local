@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build an ad-hoc signed app using only Apple Command Line Tools; no downloads."""
 from pathlib import Path
-import argparse, hashlib, json, platform, plistlib, shutil, subprocess
+import argparse, hashlib, json, platform, plistlib, shutil, subprocess, sys
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -72,6 +72,7 @@ def main():
         package = build/('Exeunt-'+info['CFBundleShortVersionString']+'-'+('-'.join(archs))+'.zip')
         if package.exists(): package.unlink()
         run('/usr/bin/ditto', '-c', '-k', '--sequesterRsrc', '--keepParent', product, package)
+        run(sys.executable, ROOT/'tools/package-notices.py', package)
         manifest = {'version':info['CFBundleShortVersionString'], 'architectures':archs,
                     'signature':'ad-hoc; not Apple notarized', 'minimum_macos':'13.0',
                     'compiler':subprocess.check_output(['/usr/bin/xcrun','swiftc','--version'], text=True).strip(),

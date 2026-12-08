@@ -16,7 +16,20 @@
     "Complete Xcode IDE build not run; Command Line Tools build and pure-strategy runner verified."
   ],
   "release_sha256": {
-    "Exeunt-1.1.1-local.2-arm64-verified.zip": "31951c8da52ce020cdd872c8e51a69b92bc43c0330a6b1cc19353ba2dc269dfa",
-    "Exeunt-1.1.1-local.2-universal.zip": "2332f910392b62806409a9b33ec414928966d40b917be774348f5c6c18690d01"
-  }
+    "Exeunt-1.1.1-local.2-arm64-verified.zip": "c37d2be149df5bc5d913e1fed2f05c505db8037dc6e646aa304169637f5a54f1",
+    "Exeunt-1.1.1-local.2-universal.zip": "26b6bd9ed51a00b3e61a538adf1d20e6ff1f6dbf843ab3a1458dba2439bb0ee7"
+  },
+  "distribution_notices": [
+    {
+      "package": "Exeunt-1.1.1-local.2-arm64-verified.zip",
+      "app_contents_unchanged": true,
+      "license_and_notice_present": true
+    },
+    {
+      "package": "Exeunt-1.1.1-local.2-universal.zip",
+      "app_contents_unchanged": true,
+      "license_and_notice_present": true
+    }
+  ],
+  "clean_github_clone_build": "main commit aeef102 cloned from private GitHub and compiled successfully on Apple Silicon; later packaging-only change appends LICENSE/NOTICE without touching App contents"
 }

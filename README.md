@@ -2,7 +2,7 @@
 
 个人维护的 Exeunt 修复版：关闭最后一个窗口时退出 App，最小化时保留窗口与 App。
 基于 [Gentatsu/exeunt v1.1.1](https://github.com/Gentatsu/exeunt/tree/v1.1.1)，沿用 MIT 许可证。
-这是个人修改版，与原作者官方发布渠道独立。
+这是个人修改版，与原作者官方发布渠道独立。源码及分发 ZIP 均附带原始 LICENSE 和来源 NOTICE；公开再分发时请继续保留。
 
 当前运行代码版本：**1.1.1-local.2**。支持 macOS 13+ 的构建目标；实际窗口测试在 macOS 26.6.2、Apple Silicon 上完成。
 
