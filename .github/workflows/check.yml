@@ -1,0 +1,16 @@
+name: Manual macOS build check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regression tests
+        run: python3 tools/run-regression-tests.py
+      - name: Build universal app
+        run: python3 tools/build.py --arch universal
+      - name: Check installer without installing
+        run: tools/install.sh --dry-run

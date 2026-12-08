@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-08",
+  "status": "passed",
+  "runtime_version": "1.1.1-local.2",
+  "runtime_source_matches_previously_tested_build": true,
+  "unit_cases": 14,
+  "unit_assertions": 33,
+  "unit_failures": 0,
+  "compiler": "Apple Swift version 6.3.3 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)\nTarget: arm64-apple-macosx26.0",
+  "universal_build": "arm64 and x86_64 compiled; lipo architectures confirmed; strict codesign verification passed",
+  "resources": "Icon generated from checked-in PNG files with iconutil; localization strings generated from checked-in xcstrings; plist format checks passed",
+  "installer": "Dry run, temporary-destination installation and existing-destination refusal passed; no current /Applications install changed",
+  "limitations": [
+    "Current UI-tested binary is the saved arm64-verified package.",
+    "Universal package compiled and checked but not launched as replacement; Intel runtime behavior not tested.",
+    "Complete Xcode IDE build not run; Command Line Tools build and pure-strategy runner verified."
+  ],
+  "release_sha256": {
+    "Exeunt-1.1.1-local.2-arm64-verified.zip": "31951c8da52ce020cdd872c8e51a69b92bc43c0330a6b1cc19353ba2dc269dfa",
+    "Exeunt-1.1.1-local.2-universal.zip": "2332f910392b62806409a9b33ec414928966d40b917be774348f5c6c18690d01"
+  }
+}

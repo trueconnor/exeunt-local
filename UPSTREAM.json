@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/Gentatsu/exeunt",
+  "tag": "v1.1.1",
+  "license": "MIT",
+  "source_archive_sha256": "8aacc4891be348fcd9e4ef06daffd9e3d1bc8e0395e79f0309b93800108c6298",
+  "local_version": "1.1.1-local.2",
+  "maintainer": "trueconnor",
+  "runtime_source_status": "Identical Swift runtime code to the locally installed and UI-tested local.2 build. Build tooling and deployment docs added for portability.",
+  "swift_quit": "Window-destruction observation considered as an architectural idea; no Swift Quit source code copied."
+}
